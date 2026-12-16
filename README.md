@@ -495,3 +495,4 @@ flowchart TB
 <!-- docs: updated 2026-11-29 -->
 <!-- docs: updated 2026-12-03 -->
 <!-- docs: updated 2026-12-09 -->
+<!-- docs: updated 2026-12-17 -->
